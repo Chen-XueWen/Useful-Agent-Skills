@@ -7,7 +7,7 @@ Something that I will use for my development work
 | --- | --- | --- |
 | **Elephant Goldfish Model (EGM)** | Open-source plugin for designing and reviewing software with agents | [github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
 | **Archify** | Turn any idea, plan, or codebase into an interactive diagram | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
-
+|**Domain Driven Design (David Souther)**| An agentic skillset providing structured descriptions for Domain-Driven Design and effective, idiomatic software development patterns |https://github.com/davidsouther/domain-driven-design|
 ---
 
 ### Security & Auditing
