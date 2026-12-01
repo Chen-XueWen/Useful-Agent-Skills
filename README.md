@@ -1,16 +1,36 @@
-# Useful Coding Agent Plugins or Skills or Framework
+# Useful Coding Agent Plugins or Skills or Framework / Library
 Something that I will use for my development work
 
-| Plugins | URL | Description|
-| -------- | ------- |------- |
-| Elephant Goldfish Model (EGM) | https://github.com/google/elephant-goldfish-model | Open-source plugin for designing and reviewing software with agents |
-| Archify | https://github.com/tt-a1i/archify | Turn any idea, plan, or codebase into an interactive diagram |
-| Security Audit Skill | https://github.com/cloudflare/security-audit-skill | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | 
-| SkillSpector | https://github.com/NVIDIA/SkillSpector | Security scanner for AI agent skills |
-| -------- | ------- |------- |
-| -------- | ------- |------- |
-| -------- | ------- |------- |
-| -------- | ------- |------- |
-| -------- | ------- |------- |
-| -------- | ------- |------- |
-| -------- | ------- |------- |
+### Agentic Workflows & Design
+
+| Tool | Description | URL |
+| --- | --- | --- |
+| **Elephant Goldfish Model (EGM)** | Open-source plugin for designing and reviewing software with agents | [github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| **Archify** | Turn any idea, plan, or codebase into an interactive diagram | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
+
+---
+
+### Security & Auditing
+
+| Tool | Description | URL |
+| --- | --- | --- |
+| **Security Audit Skill** | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| **SkillSpector** | Security scanner for AI agent skills | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
+
+---
+
+### Knowledge Graphs & Semantic Reasoning
+
+| Tool | Description | URL |
+| --- | --- | --- |
+| **Auto Ontology** | Python framework for building semantic, graph-based reasoning layers over data | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
+| **Trustgraph** | The open source ontology hypergraph runtime for AI agents | [github.com/trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) |
+| **Semantica** | Graph-Native Semantic Layer for Trustworthy Enterprise AI | [github.com/semantica-agi/semantica](https://github.com/semantica-agi/semantica) |
+
+---
+
+### Data & Document Extraction
+
+| Tool | Description | URL |
+| --- | --- | --- |
+| **LandingAI ADE** | Python library for Agentic Document Extraction (ADE) | [github.com/landing-ai/ade-python](https://github.com/landing-ai/ade-python) |
