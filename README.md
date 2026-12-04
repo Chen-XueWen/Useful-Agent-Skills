@@ -17,6 +17,7 @@ Something that I will use for my development work
 | Tool | Description | URL |
 | --- | --- | --- |
 | **Archify** | Turn any idea, plan, or codebase into an interactive diagram | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
+| **Awesome DESIGN.md** | A collection of DESIGN.md files based on popular brand design systems. Drop one into your project and let coding agents generate a matching UI | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 
 ---
 
