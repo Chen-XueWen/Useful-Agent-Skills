@@ -12,7 +12,7 @@ Something that I will use for my development work
 | **ECC** | Agent harness performance optimization system with skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
 ---
 
-### Presentation / Design
+### Presentation & Design
 
 | Tool | Description | URL |
 | --- | --- | --- |
