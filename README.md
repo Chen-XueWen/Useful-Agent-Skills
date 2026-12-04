@@ -37,3 +37,11 @@ Something that I will use for my development work
 | Tool | Description | URL |
 | --- | --- | --- |
 | **LandingAI ADE** | Python library for Agentic Document Extraction (ADE) | [github.com/landing-ai/ade-python](https://github.com/landing-ai/ade-python) |
+
+---
+
+### Coding Agents
+
+| Tool | Description | URL |
+| --- | --- | --- |
+| **FreeHand** | Agent harness that leaves decisions to the model: a ~200-word prompt, one bash tool, a self-edited context, and a meter for context, cost and time | [github.com/microsoft/FreeHand](https://github.com/microsoft/FreeHand) |
