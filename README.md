@@ -10,6 +10,7 @@ Something that I will use for my development work
 |**Domain Driven Design (David Souther)**| An agentic skillset providing structured descriptions for Domain-Driven Design and effective, idiomatic software development patterns |https://github.com/davidsouther/domain-driven-design|
 | **Skill Distill** | Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task | [github.com/sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) |
 | **Paperclip** | Open-source app for managing agents at work | [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip) |
+| **ECC** | Agent harness performance optimization system with skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
 ---
 
 ### Security & Auditing
