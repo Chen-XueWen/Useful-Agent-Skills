@@ -10,6 +10,7 @@ Something that I will use for my development work
 | **Skill Distill** | Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task | [github.com/sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) |
 | **Paperclip** | Open-source app for managing agents at work | [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip) |
 | **ECC** | Agent harness performance optimization system with skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| **oh-my-hermes** | Operating layer for Hermes Agent that puts a coworker with its own skill and model on each lane, running in parallel | [github.com/rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) |
 ---
 
 ### Presentation & Design
