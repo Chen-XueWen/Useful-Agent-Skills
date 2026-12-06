@@ -20,6 +20,9 @@ Something that I will use for my development work
 | **Archify** | Turn any idea, plan, or codebase into an interactive diagram | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
 | **Awesome DESIGN.md** | A collection of DESIGN.md files based on popular brand design systems. Drop one into your project and let coding agents generate a matching UI | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 | **Diagram Design** | Agent skill that draws editorial diagrams (54 types) as a single self-contained HTML + SVG file | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
+| **Impeccable** | Design vocabulary for coding agents: steer with commands like polish and bolder, review with critique and audit, and catch AI slop before it ships | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| **Interfaces Skills (Jakub Krehel)** | Agent skills for building great interfaces: UI, motion, typography, colors, accessibility, layout and product writing, plus interface review and Figma-to-code | [github.com/jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| **Skills for Designers and Engineers (Emil Kowalski)** | Skills to help designers and engineers make better UI and animation decisions, drawn from experience at Vercel and Linear | [github.com/emilkowalski/skills](https://github.com/emilkowalski/skills) |
 
 ---
 
