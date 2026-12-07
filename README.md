@@ -11,6 +11,7 @@ Something that I will use for my development work
 | **Paperclip** | Open-source app for managing agents at work | [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip) |
 | **ECC** | Agent harness performance optimization system with skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond | [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC) |
 | **oh-my-hermes** | Operating layer for Hermes Agent that puts a coworker with its own skill and model on each lane, running in parallel | [github.com/rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) |
+| **Multica** | Shared task board where people and AI coding agents work as teammates. Source-available and self-hostable | [github.com/multica-ai/multica](https://github.com/multica-ai/multica) |
 ---
 
 ### Presentation & Design
