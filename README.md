@@ -34,7 +34,7 @@ Something that I will use for my development work
 | **Security Audit Skill** | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | **SkillSpector** | Security scanner for AI agent skills | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
 | **reverse-skill** | Cybersecurity skill router pack for reverse engineering, authorized penetration testing, and security research with AI-powered routing, on-demand toolchain bootstrapping, and a self-evolving knowledge base | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
-| **46 AI Pentesting Frameworks for 2027** | Curated breakdown of 46 AI pentesting frameworks across 7 categories with repository links and infographic (source: @rkafahje / AICloudReport) | [ai-pentesting-frameworks-2027.md](ai-pentesting-frameworks-2027.md) |
+| **46 AI Pentesting Frameworks for 2027** | Curated breakdown of 46 AI pentesting frameworks across 7 categories with repository links and infographic (credit: [Rami Alkafahje](https://www.linkedin.com/in/rami-alkafahje/) / [The AICloudReport](https://www.aicloudreport.com/)) | [ai-pentesting-frameworks-2027.md](ai-pentesting-frameworks-2027.md) |
 
 ---
 
