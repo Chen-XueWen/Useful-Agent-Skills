@@ -54,6 +54,7 @@ Something that I will use for my development work
 | Tool | Description | URL |
 | --- | --- | --- |
 | **LandingAI ADE** | Python library for Agentic Document Extraction (ADE) | [github.com/landing-ai/ade-python](https://github.com/landing-ai/ade-python) |
+| **PixelRAG** | Visual retrieval-augmented generation and pixel-native search over rendered web and document screenshots instead of parsed text ([arXiv:2606.28344](https://arxiv.org/abs/2606.28344)) | [github.com/StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) |
 
 ---
 
