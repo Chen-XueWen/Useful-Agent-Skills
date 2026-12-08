@@ -157,6 +157,7 @@ Something that I will use for my development work
 | **Auto Ontology** | Python framework for building semantic, graph-based reasoning layers over data | [github.com/NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) |
 | **Trustgraph** | The open source ontology hypergraph runtime for AI agents | [github.com/trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) |
 | **Semantica** | Graph-Native Semantic Layer for Trustworthy Enterprise AI | [github.com/semantica-agi/semantica](https://github.com/semantica-agi/semantica) |
+| **The Ontology Landscape (Dec 2026)** | Quadrant map of 16 open ontology specifications and platform implementations by semantic portability and ontology expressiveness (credit: [Kathrin Füllenbach, PhD](https://www.linkedin.com/in/kfuellenbach/)) | [ontology-landscape.md](ontology-landscape.md) |
 
 ---
 
