@@ -34,6 +34,27 @@ Something that I will use for my development work
 | **Security Audit Skill** | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | [github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | **SkillSpector** | Security scanner for AI agent skills | [github.com/NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
 
+#### 46 AI Pentesting Frameworks for 2027
+
+*Source: @rkafahje / AICloudReport (GitGuardian + official repositories)*
+
+| Primary Use Case | Frameworks & Open-Source Projects |
+| --- | --- |
+| **Multi-Stage Pentesting & Orchestration (18)** | ARTEX, ScopeWeaver *(ARTEX derivative)*, ycode *(ARTEX derivative)*, PentAGI, RedAmon, Xalgorix, Pentest-Swarm-AI, LuaN1aoAgent, AIRecon, REDCELL, pentestcode, cain-agent, DARKMOON, PentestAgent, sapper-v2, CAIRN, PentestGPT, AutoRedTeam |
+| **Web App & API Testing (7)** | Strix, pentest-ai, PentesterFlow, SHANNON, deadend-cli, Apex, T3MP3ST |
+| **Command & Control (C2) (5)** | Sage, echidna, virga, Pojun *(ARTEX derivative)*, FORANG *(ARTEX derivative)* |
+| **Offensive Agents & Coding Harnesses (6)** | RAPTOR, Nebula, CyberStrikeAI, CYBERMES, DECEPTICON, cyber-harness |
+| **Broader Agent Frameworks (2)** | Agent Zero, CAI |
+| **Security-Tool Integration (MCP) (2)** | Mergen MCP, HexStrike |
+| **Research Prototypes (6)** | Incalmo, HackSynth, hackingBuddyGPT, AutoPT, VulnBot, Ares |
+
+<details>
+<summary>View original infographic</summary>
+
+![46 AI Pentesting Frameworks for 2027](assets/ai-pentesting-frameworks-2027.jpg)
+
+</details>
+
 ---
 
 ### Knowledge Graphs & Semantic Reasoning
