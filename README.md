@@ -46,7 +46,7 @@ Something that I will use for my development work
 | **Trustgraph** | The open source ontology hypergraph runtime for AI agents | [github.com/trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) |
 | **Semantica** | Graph-Native Semantic Layer for Trustworthy Enterprise AI | [github.com/semantica-agi/semantica](https://github.com/semantica-agi/semantica) |
 | **The Ontology Landscape (Dec 2026)** | Quadrant map of 16 open ontology specifications and platform implementations by semantic portability and ontology expressiveness (credit: [Kathrin Füllenbach, PhD](https://www.linkedin.com/in/kfuellenbach/)) | [ontology-landscape.md](ontology-landscape.md) |
-| **OntologyBench** | Benchmark for how agents construct, use, and refine enterprise ontologies. Human-verified gold ontologies consistently improve downstream reasoning over raw data, whereas auto-built ontologies yield no significant gain and cause negative transfer when schema or join quality is low.<br>General-purpose coding agents outperform dedicated ontology builders by writing code to inspect raw files and verify data invariants, and while failure-driven repair recovers seen questions, those fixes fail to generalize to held-out questions. | [arxiv.org/abs/2612.10226](https://arxiv.org/abs/2612.10226) |
+| **OntologyBench** | Gold ontologies beat raw data, while auto-built ones give no gain and hurt when joins are weak.<br>Coding agents beat dedicated builders; failure-driven repairs do not generalize. | [arxiv.org/abs/2612.10226](https://arxiv.org/abs/2612.10226) |
 
 ---
 
