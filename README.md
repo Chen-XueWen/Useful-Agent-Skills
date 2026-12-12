@@ -17,12 +17,16 @@ Something that I will use for my development work
 
 | Tool | Description | URL |
 | --- | --- | --- |
+| **Anatomy** | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects | [github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
 | **Archify** | Turn any idea, plan, or codebase into an interactive diagram | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
 | **Awesome DESIGN.md** | A collection of DESIGN.md files based on popular brand design systems. Drop one into your project and let coding agents generate a matching UI | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 | **Diagram Design** | Agent skill that draws editorial diagrams (54 types) as a single self-contained HTML + SVG file | [github.com/cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
+| **Godogen** | Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well | [github.com/htdt/godogen](https://github.com/htdt/godogen) |
 | **Impeccable** | Design vocabulary for coding agents: steer with commands like polish and bolder, review with critique and audit, and catch AI slop before it ships | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
 | **Interfaces Skills (Jakub Krehel)** | Agent skills for building great interfaces: UI, motion, typography, colors, accessibility, layout and product writing, plus interface review and Figma-to-code | [github.com/jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| **Scroll World** | A skill that turns any brand into a scrollable 3D world landing page | [github.com/oso95/scroll-world](https://github.com/oso95/scroll-world) |
 | **Skills for Designers and Engineers (Emil Kowalski)** | Skills to help designers and engineers make better UI and animation decisions, drawn from experience at Vercel and Linear | [github.com/emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| **Visual Skills** | Curated visual directory of ~200 open-source visual Claude skills (websites, motion, presentations, 3D/spatial, and game visuals) with live output previews | [visualskills.dev](https://visualskills.dev) |
 
 ---
 
