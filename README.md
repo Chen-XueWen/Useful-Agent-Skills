@@ -51,6 +51,7 @@ Something that I will use for my development work
 | **Trustgraph** | The open source ontology hypergraph runtime for AI agents | [github.com/trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) |
 | **Semantica** | Graph-Native Semantic Layer for Trustworthy Enterprise AI | [github.com/semantica-agi/semantica](https://github.com/semantica-agi/semantica) |
 | **The Ontology Landscape (Dec 2026)** | Quadrant map of 16 open ontology specifications and platform implementations by semantic portability and ontology expressiveness (credit: [Kathrin Füllenbach, PhD](https://www.linkedin.com/in/kfuellenbach/)) | [ontology-landscape.md](ontology-landscape.md) |
+| **The Ontology Trilogy** | Three open-source projects (`ontology-anything`, `meta-ontology-lean`, `auto-ontology-mcp`) that extract files into ontologies, verify cross-ontology mappings with Lean 4 kernel proofs, and serve them via MCP | [ontology-trilogy.md](ontology-trilogy.md) |
 | **OntologyBench** | Gold ontologies beat raw data, while auto-built ones give no gain and hurt when joins are weak.<br>Coding agents beat dedicated builders; failure-driven repairs do not generalize. | [arxiv.org/abs/2612.10226](https://arxiv.org/abs/2612.10226) |
 
 ---
